@@ -1,6 +1,7 @@
 When we talk about NEET, most of the focus is on the student—what they studied, how they managed their time, which books they followed. But there’s another story that runs silently in the background. The story of the parents.
 Behind every NEET rank is a parent who stayed up late, worried silently, encouraged through breakdowns, and cheered after small wins. This blog is about them—the real MVPs.
-Let’s walk through a few real experiences that show how much a parent’s presence, patience, and understanding can shape a NEET journey.![Prof. Dhananjay Kumar Delhi Univ. 20 years Exp.](https://static.wixstatic.com/media/dcc1da_f0e6d2bc216f4cf0b4a8c7a0f1485210~mv2.jpg/v1/fill/w_270,h_271,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Online%20Physics%20Tutor%20for%20NEET%20(Dhananjay%20Kumar).jpg)
+Let’s walk through a few real experiences that show how much a parent’s presence, patience, and understanding can shape a NEET journey.
+![Prof. Dhananjay Kumar Delhi Univ. 20 years Exp.](https://static.wixstatic.com/media/dcc1da_f0e6d2bc216f4cf0b4a8c7a0f1485210~mv2.jpg/v1/fill/w_270,h_271,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Online%20Physics%20Tutor%20for%20NEET%20(Dhananjay%20Kumar).jpg)
 A Father Who Became a Schedule Manager
 Mehul from Jaipur was always a brilliant student. But in the chaos of online classes, mock tests, and coaching deadlines, he started falling behind. His mother worked full time. His father, a retired army man, stepped in—not with lectures, but with structure.
 Every evening, he’d sit with Mehul to plan the next day: revision slots, online classes, mock test timings. He didn’t understand Physics or Chemistry, but he understood discipline.
